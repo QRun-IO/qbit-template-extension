@@ -1,6 +1,8 @@
-/*******************************************************************************
- ** Example table customizer.
- *******************************************************************************/
+/*
+ * Copyright (c) 2022-2025 QRunIO, LLC
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
 package com.kingsrook.qbits.example.customizers;
 
 import com.kingsrook.qqq.backend.core.model.metadata.tables.QTableMetaData;
